@@ -1,0 +1,41 @@
+@font-face{font-family:Lilita;src:url(fonts/LilitaOne.ttf)}
+@font-face{font-family:Nunito;src:url(fonts/Nunito-Bold.ttf);font-weight:700}
+@font-face{font-family:Nunito;src:url(fonts/Nunito-ExtraBold.ttf);font-weight:800}
+:root{--navy:#0f2a6b;--navy2:#16245a;--blue:#2f6bff;--royal:#2a55e0;--sky:#6ab8ff;--yellow:#ffc928;--red:#ff4a3a;--green:#3ccf4e;--card:#ffffff;--ink:#1b2350}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,-apple-system,system-ui,sans-serif;font-weight:700;color:var(--ink);background:linear-gradient(180deg,#7cc4ff 0,#4f95ff 420px,#2f6bff 900px,#2449c9 100%);min-height:100vh}
+a{color:var(--blue)}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:rgba(15,42,107,.88);backdrop-filter:blur(8px)}
+.nav a.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Lilita;font-size:22px;letter-spacing:.5px}
+.nav a.brand img{width:36px;height:36px;border-radius:9px;border:2px solid #fff}
+.nav .links a{color:#fff;text-decoration:none;margin-left:18px;font-weight:800;font-size:15px;opacity:.9}
+.nav .links a:hover,.nav .links a.on{opacity:1;color:var(--yellow)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:40px 0 30px}
+.hero .logo{width:min(440px,90%);display:block;filter:drop-shadow(0 10px 18px rgba(0,20,80,.35))}
+.hero h2{font-family:Lilita;font-weight:400;color:#fff;font-size:34px;line-height:1.15;margin:10px 0 14px;text-shadow:0 3px 0 var(--navy)}
+.hero p{color:#fff;font-size:18px;line-height:1.55;margin:0 0 22px;max-width:520px}
+.keyart{width:100%;max-width:360px;justify-self:center;border-radius:34px;border:6px solid #fff;box-shadow:0 18px 40px rgba(0,20,80,.45);transform:rotate(3deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Lilita;font-weight:400;font-size:24px;color:#fff;text-decoration:none;padding:14px 28px;border-radius:18px;background:linear-gradient(180deg,#6ee06a,#2fb43a);border:4px solid var(--navy);box-shadow:0 6px 0 var(--navy);text-shadow:0 2px 0 rgba(0,60,0,.45);transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:26px;height:26px;fill:#fff}
+.note{display:block;color:#e6efff;font-size:14px;margin-top:10px}
+.section-title{font-family:Lilita;font-weight:400;font-size:40px;color:var(--yellow);text-align:center;margin:46px 0 18px;text-shadow:0 4px 0 var(--navy),0 0 1px var(--navy);-webkit-text-stroke:2px var(--navy)}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory}
+.shots img{height:460px;border-radius:24px;border:4px solid #fff;scroll-snap-align:center;box-shadow:0 10px 24px rgba(0,20,80,.4)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:4px solid var(--navy);border-radius:22px;padding:20px 22px;box-shadow:0 6px 0 var(--navy)}
+.card h3{font-family:Lilita;font-weight:400;font-size:24px;margin:0 0 6px;color:var(--royal)}
+.card p,.card li{font-size:16px;line-height:1.55;margin:0}
+.card ul{margin:6px 0 0;padding-left:20px}.card li{margin:4px 0}
+.card .emoji{font-size:30px;display:block;margin-bottom:6px}
+.page-head{text-align:center;padding:42px 0 10px;color:#fff}
+.page-head h1{font-family:Lilita;font-weight:400;font-size:48px;margin:0;color:var(--yellow);-webkit-text-stroke:2px var(--navy);text-shadow:0 4px 0 var(--navy)}
+.page-head p{font-size:17px;margin:8px 0 0;opacity:.95}
+.doc{display:grid;gap:16px;margin:22px auto 0;max-width:820px}
+.cta-band{margin:50px 0 10px;text-align:center;background:var(--navy2);border-radius:28px;padding:34px 20px;color:#fff;border:4px solid #fff}
+.cta-band h2{font-family:Lilita;font-weight:400;font-size:34px;margin:0 0 16px;color:#fff}
+footer{text-align:center;color:#dfe8ff;font-size:14px;padding:34px 20px 40px}
+footer a{color:#fff;margin:0 8px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{grid-template-columns:1fr;text-align:center;padding-top:24px}.hero p{margin-left:auto;margin-right:auto}.hero .logo{margin:0 auto}.keyart{max-width:260px}.shots img{height:380px}.nav .links a{margin-left:12px;font-size:14px}.section-title{font-size:32px}.page-head h1{font-size:38px}}
